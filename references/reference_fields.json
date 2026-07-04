@@ -1,0 +1,74 @@
+{
+  "reference_base": {
+    "url": "https://kwyzgwymk1j.feishu.cn/wiki/OQrHwaPVbinxl6kyb3ScSJIdn1f",
+    "wiki_node_token": "OQrHwaPVbinxl6kyb3ScSJIdn1f",
+    "obj_token": "R4Lzbve5oa5Jx0sTm7mcihVyn8e",
+    "obj_type": "bitable"
+  },
+  "workspace_info": {
+    "parent_title": "2026年工作计划",
+    "parent_wiki_node_token": "XKQDwn4HaiTo9NkJz5RcYWMsnRg",
+    "space_id": "7490053072341843987",
+    "monthly_plan_prefix": "月工作计划",
+    "work_item_prefix": "月重点工作（会员营销部）"
+  },
+  "fields": [
+    {
+      "id": "fldtpN57RU",
+      "name": "本月重点工作",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "fldCPALu8A",
+      "name": "执行目标、要点",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "fldoQ4wc5Y",
+      "name": "执行人",
+      "type": "user",
+      "multiple": true,
+      "required": true
+    },
+    {
+      "id": "fldXS4sdhX",
+      "name": "第一周进度",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "fld6Y9t9tH",
+      "name": "第二周进度",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "fldAH832dk",
+      "name": "第三周进度",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "fldB04q0jP",
+      "name": "完成情况",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "fldwXIvWiC",
+      "name": "完结状态",
+      "type": "select",
+      "options": ["已完成", "同意延期", "未完成"],
+      "required": false
+    },
+    {
+      "id": "fldrXZTta9",
+      "name": "父记录",
+      "type": "link",
+      "required": false
+    }
+  ],
+  "batch_create_fields_order": ["本月重点工作", "执行目标、要点", "执行人"]
+}

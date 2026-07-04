@@ -1,0 +1,4 @@
+interface:
+  display_name: "月度重点工作录入"
+  short_description: "填写月度重点工作到飞书多维表格，自动定位Base并批量写入"
+  default_prompt: "Use $wubc-monthly-work-plan to write monthly work plans to Feishu's bitable, including locating the target Base, searching for executors, and batch-creating records in structured format."
